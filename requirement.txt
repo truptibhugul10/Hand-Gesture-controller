@@ -1,0 +1,14 @@
+@@ -0,0 +1,13 @@
+# Core computer vision and ML
+opencv-python>=4.5.0
+mediapipe>=1.0.0
+
+# Windows audio control
+pycaw>=20181226
+comtypes>=1.1.10
+
+# Keyboard / mouse / screenshot automation
+pyautogui>=0.9.53
+
+# Numerical operations
+numpy>=1.21.0
